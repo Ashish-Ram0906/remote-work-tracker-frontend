@@ -1,11 +1,11 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { Circle } from "lucide-react";
+import { ChartNetwork, Circle } from "lucide-react";
 import { UserAuthForm } from "@/components/user-auth-form";
 
 export const metadata: Metadata = {
-  title: "Sign In",
-  description: "Sign In Page.",
+  title: "Login",
+  description: "Login Page.",
 };
 
 export default function AuthenticationPage() {
@@ -18,20 +18,20 @@ export default function AuthenticationPage() {
 
           <div className="relative z-20 flex items-center text-4xl font-medium">
             {/* logo*/}
-            <Circle
+            <ChartNetwork
               className="mr-4 h-12 w-12 text-[#D6FF00]"
               width={48}
               height={48}
             />
-            Flam
+            RWT
           </div>
 
           <div className="relative z-20 mt-8 text-center">
             <h2 className="text-xl text-gray-300">
-              Welcome to the HR Dashboard
+              Welcome to the Remote Work Tracker
             </h2>
             <p className="text-gray-400 mt-2">
-              Manage your workforce efficiently
+              Manage your remote workforce efficiently
             </p>
           </div>
         </div>
@@ -46,7 +46,7 @@ export default function AuthenticationPage() {
                 width={40}
                 height={40}
               />
-              <span className="text-3xl font-medium text-white">Flam</span>
+              <span className="text-3xl font-medium text-white">RWT</span>
             </div>
 
             <div className="flex flex-col space-y-2 text-center">
@@ -54,7 +54,7 @@ export default function AuthenticationPage() {
                 Welcome Back
               </h1>
               <p className="text-sm sm:text-base text-gray-400">
-                Sign in to your account to continue
+                Login to your account to continue
               </p>
             </div>
 
@@ -64,14 +64,14 @@ export default function AuthenticationPage() {
             <p className="px-2 sm:px-4 text-center text-xs sm:text-sm text-gray-400 leading-relaxed">
               By clicking continue, you agree to our{" "}
               <Link
-                href="https://www.flamapp.ai/terms"
+                href=""
                 className="underline underline-offset-4 text-gray-300 hover:text-[#D6FF00] transition-colors"
               >
                 Terms of Service
               </Link>{" "}
               and{" "}
               <Link
-                href="https://www.flamapp.ai/privacy"
+                href=""
                 className="underline underline-offset-4 text-gray-300 hover:text-[#D6FF00] transition-colors"
               >
                 Privacy Policy
